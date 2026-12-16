@@ -40,9 +40,8 @@ Your objective is to activate checkpoints, manage your movement noise, and reach
 3. Open the extracted folder.
 4. Run `TheSilentExit.exe`.
 
-## Screenshots
-
-Add screenshots of the title screen, Maze, Poolroom, Dark Room, and gameplay.
+## Game Visuals
+![Game UI](image.png)
 
 ## Development Status
 
