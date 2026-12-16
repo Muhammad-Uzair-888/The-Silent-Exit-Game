@@ -41,16 +41,18 @@ Your objective is to activate checkpoints, manage your movement noise, and reach
 4. Run `TheSilentExit.exe`.
 
 ## Game Visuals
-![Game UI](image.png)
 
-![alt text](image-1.png)
+![Game Screenshot](Assets/GameVisuals/UI2.png)
 
-![alt text](image-2.png)
+![Game Screenshot](Assets/GameVisuals/Rooms1.png)
 
-![alt text](image-3.png)
+![Game Screenshot](Assets/GameVisuals/Rooms.png)
 
-![alt text](image-4.png)
+![Game Screenshot](Assets/GameVisuals/Enemy.png)
 
-![alt text](image-5.png)
+![Game Screenshot](Assets/GameVisuals/Corridor.png)
 
-![alt text](image-6.png)
+![Game Screenshot](Assets/GameVisuals/UI1.png)
+
+![Game Screenshot](Assets/GameVisuals/UI.png)
+
