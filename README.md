@@ -43,6 +43,18 @@ Your objective is to activate checkpoints, manage your movement noise, and reach
 ## Game Visuals
 ![Game UI](image.png)
 
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
+![alt text](image-4.png)
+
+![alt text](image-5.png)
+
+![alt text](image-6.png)
+
 ## Development Status
 
 Add the current release version and development information here.
