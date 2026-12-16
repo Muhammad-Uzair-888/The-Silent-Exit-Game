@@ -54,7 +54,3 @@ Your objective is to activate checkpoints, manage your movement noise, and reach
 ![alt text](image-5.png)
 
 ![alt text](image-6.png)
-
-## Development Status
-
-Add the current release version and development information here.
